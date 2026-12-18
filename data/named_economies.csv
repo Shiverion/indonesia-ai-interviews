@@ -1,0 +1,150 @@
+country_code,country,iso3,tier,anthropic_region
+AD,Andorra,AND,High income,Western Europe
+AE,United Arab Emirates,ARE,High income,Middle East
+AL,Albania,ALB,Upper middle income,Western Europe
+AM,Armenia,ARM,Upper middle income,Central Asia and the Caucasus
+AO,Angola,AGO,Lower middle income,Sub-Saharan Africa
+AR,Argentina,ARG,Upper middle income,Latin America and the Caribbean
+AT,Austria,AUT,High income,Western Europe
+AU,Australia,AUS,High income,Oceania
+AZ,Azerbaijan,AZE,Upper middle income,Central Asia and the Caucasus
+BA,Bosnia & Herzegovina,BIH,Upper middle income,Western Europe
+BD,Bangladesh,BGD,Lower middle income,South Asia
+BE,Belgium,BEL,High income,Western Europe
+BF,Burkina Faso,BFA,Low income,Sub-Saharan Africa
+BG,Bulgaria,BGR,High income,Eastern Europe
+BH,Bahrain,BHR,High income,Middle East
+BI,Burundi,BDI,Low income,Sub-Saharan Africa
+BJ,Benin,BEN,Lower middle income,Sub-Saharan Africa
+BO,Bolivia,BOL,Lower middle income,Latin America and the Caribbean
+BR,Brazil,BRA,Upper middle income,Latin America and the Caribbean
+BW,Botswana,BWA,Upper middle income,Sub-Saharan Africa
+CA,Canada,CAN,High income,North America
+CD,Congo - Kinshasa,COD,Low income,Sub-Saharan Africa
+CG,Congo - Brazzaville,COG,Lower middle income,Sub-Saharan Africa
+CH,Switzerland,CHE,High income,Western Europe
+CI,Côte d’Ivoire,CIV,Lower middle income,Sub-Saharan Africa
+CL,Chile,CHL,High income,Latin America and the Caribbean
+CM,Cameroon,CMR,Lower middle income,Sub-Saharan Africa
+CO,Colombia,COL,Upper middle income,Latin America and the Caribbean
+CR,Costa Rica,CRI,High income,Latin America and the Caribbean
+CY,Cyprus,CYP,High income,Middle East
+CZ,Czechia,CZE,High income,Eastern Europe
+DE,Germany,DEU,High income,Western Europe
+DK,Denmark,DNK,High income,Western Europe
+DO,Dominican Republic,DOM,Upper middle income,Latin America and the Caribbean
+DZ,Algeria,DZA,Upper middle income,North Africa
+EC,Ecuador,ECU,Upper middle income,Latin America and the Caribbean
+EE,Estonia,EST,High income,Western Europe
+EG,Egypt,EGY,Lower middle income,North Africa
+ES,Spain,ESP,High income,Western Europe
+ET,Ethiopia,ETH,Low income,Sub-Saharan Africa
+FI,Finland,FIN,High income,Western Europe
+FR,France,FRA,High income,Western Europe
+GA,Gabon,GAB,Upper middle income,Sub-Saharan Africa
+GB,United Kingdom,GBR,High income,Western Europe
+GE,Georgia,GEO,Upper middle income,Central Asia and the Caucasus
+GH,Ghana,GHA,Lower middle income,Sub-Saharan Africa
+GN,Guinea,GIN,Lower middle income,Sub-Saharan Africa
+GP,Guadeloupe,,,Latin America and the Caribbean
+GR,Greece,GRC,High income,Western Europe
+GT,Guatemala,GTM,Upper middle income,Latin America and the Caribbean
+HN,Honduras,HND,Lower middle income,Latin America and the Caribbean
+HR,Croatia,HRV,High income,Western Europe
+HT,Haiti,HTI,Lower middle income,Latin America and the Caribbean
+HU,Hungary,HUN,High income,Eastern Europe
+ID,Indonesia,IDN,Upper middle income,Southeast Asia
+IE,Ireland,IRL,High income,Western Europe
+IL,Israel,ISR,High income,Middle East
+IN,India,IND,Lower middle income,South Asia
+IQ,Iraq,IRQ,Upper middle income,Middle East
+IS,Iceland,ISL,High income,Western Europe
+IT,Italy,ITA,High income,Western Europe
+JM,Jamaica,JAM,Upper middle income,Latin America and the Caribbean
+JO,Jordan,JOR,Upper middle income,Middle East
+JP,Japan,JPN,High income,East Asia
+KE,Kenya,KEN,Lower middle income,Sub-Saharan Africa
+KG,Kyrgyzstan,KGZ,Lower middle income,Central Asia and the Caucasus
+KH,Cambodia,KHM,Lower middle income,Southeast Asia
+KR,South Korea,KOR,High income,East Asia
+KW,Kuwait,KWT,High income,Middle East
+KZ,Kazakhstan,KAZ,Upper middle income,Central Asia and the Caucasus
+LA,Laos,LAO,Lower middle income,Southeast Asia
+LB,Lebanon,LBN,Lower middle income,Middle East
+LK,Sri Lanka,LKA,Upper middle income,South Asia
+LR,Liberia,LBR,Low income,Sub-Saharan Africa
+LT,Lithuania,LTU,High income,Western Europe
+LU,Luxembourg,LUX,High income,Western Europe
+LV,Latvia,LVA,High income,Western Europe
+LY,Libya,LBY,Upper middle income,North Africa
+MA,Morocco,MAR,Lower middle income,North Africa
+MD,Moldova,MDA,Upper middle income,Eastern Europe
+ME,Montenegro,MNE,Upper middle income,Western Europe
+MG,Madagascar,MDG,Low income,Sub-Saharan Africa
+MK,North Macedonia,MKD,Upper middle income,Western Europe
+ML,Mali,MLI,Low income,Sub-Saharan Africa
+MN,Mongolia,MNG,Upper middle income,East Asia
+MQ,Martinique,,,Latin America and the Caribbean
+MR,Mauritania,MRT,Lower middle income,Sub-Saharan Africa
+MT,Malta,MLT,High income,Western Europe
+MU,Mauritius,MUS,Upper middle income,Sub-Saharan Africa
+MV,Maldives,MDV,Upper middle income,South Asia
+MW,Malawi,MWI,Low income,Sub-Saharan Africa
+MX,Mexico,MEX,Upper middle income,Latin America and the Caribbean
+MY,Malaysia,MYS,Upper middle income,Southeast Asia
+MZ,Mozambique,MOZ,Low income,Sub-Saharan Africa
+NA,Namibia,NAM,Lower middle income,Sub-Saharan Africa
+NC,New Caledonia,NCL,High income,Oceania
+NE,Niger,NER,Low income,Sub-Saharan Africa
+NG,Nigeria,NGA,Lower middle income,Sub-Saharan Africa
+NI,Nicaragua,NIC,Lower middle income,Latin America and the Caribbean
+NL,Netherlands,NLD,High income,Western Europe
+NO,Norway,NOR,High income,Western Europe
+NP,Nepal,NPL,Lower middle income,South Asia
+NZ,New Zealand,NZL,High income,Oceania
+OM,Oman,OMN,High income,Middle East
+PA,Panama,PAN,High income,Latin America and the Caribbean
+PE,Peru,PER,Upper middle income,Latin America and the Caribbean
+PF,French Polynesia,PYF,High income,Oceania
+PG,Papua New Guinea,PNG,Lower middle income,Oceania
+PH,Philippines,PHL,Upper middle income,Southeast Asia
+PK,Pakistan,PAK,Lower middle income,South Asia
+PL,Poland,POL,High income,Eastern Europe
+PR,Puerto Rico,PRI,High income,Latin America and the Caribbean
+PS,Palestinian Territories,PSE,Lower middle income,Middle East
+PT,Portugal,PRT,High income,Western Europe
+PY,Paraguay,PRY,Upper middle income,Latin America and the Caribbean
+QA,Qatar,QAT,High income,Middle East
+RE,Réunion,,,Sub-Saharan Africa
+RO,Romania,ROU,High income,Eastern Europe
+RS,Serbia,SRB,Upper middle income,Western Europe
+RW,Rwanda,RWA,Low income,Sub-Saharan Africa
+SA,Saudi Arabia,SAU,High income,Middle East
+SD,Sudan,SDN,Low income,North Africa
+SE,Sweden,SWE,High income,Western Europe
+SG,Singapore,SGP,High income,Southeast Asia
+SI,Slovenia,SVN,High income,Western Europe
+SK,Slovakia,SVK,High income,Eastern Europe
+SL,Sierra Leone,SLE,Low income,Sub-Saharan Africa
+SN,Senegal,SEN,Lower middle income,Sub-Saharan Africa
+SO,Somalia,SOM,Low income,Sub-Saharan Africa
+SV,El Salvador,SLV,Upper middle income,Latin America and the Caribbean
+TD,Chad,TCD,Low income,Sub-Saharan Africa
+TG,Togo,TGO,Lower middle income,Sub-Saharan Africa
+TH,Thailand,THA,Upper middle income,Southeast Asia
+TJ,Tajikistan,TJK,Lower middle income,Central Asia and the Caucasus
+TN,Tunisia,TUN,Lower middle income,North Africa
+TR,Türkiye,TUR,Upper middle income,Middle East
+TT,Trinidad & Tobago,TTO,High income,Latin America and the Caribbean
+TW,Taiwan,TWN,High income,East Asia
+TZ,Tanzania,TZA,Lower middle income,Sub-Saharan Africa
+UA,Ukraine,UKR,Upper middle income,Eastern Europe
+UG,Uganda,UGA,Low income,Sub-Saharan Africa
+US,United States,USA,High income,North America
+UY,Uruguay,URY,High income,Latin America and the Caribbean
+UZ,Uzbekistan,UZB,Lower middle income,Central Asia and the Caucasus
+VN,Vietnam,VNM,Upper middle income,Southeast Asia
+XK,Kosovo,XKX,Upper middle income,Western Europe
+ZA,South Africa,ZAF,Upper middle income,Sub-Saharan Africa
+ZM,Zambia,ZMB,Lower middle income,Sub-Saharan Africa
+ZW,Zimbabwe,ZWE,Lower middle income,Sub-Saharan Africa
